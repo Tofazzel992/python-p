@@ -17,7 +17,7 @@ while True:
     if choice == "1":
 
         if total_seats == 0:
-            print("great!")
+            print("housefull!")
             continue
 
         tickets = input("how many ticket do you need: ")
@@ -57,7 +57,7 @@ while True:
         total_income += amount
 
         print("\n======= TICKET RECEIPT =======")
-        print(f"rute: dhaka → sylhet")
+        print(f"rute: dhaka → chitagong")
         print(f"type of passenger: {passenger}")
         print(f"tickets number: {tickets}")
         print(f"final fee: {tickets * price:.2f}")
@@ -69,7 +69,7 @@ while True:
         print("==============================")
 
         if total_seats == 0:
-            print("great! ")
+            print("houseful! ")
 
     elif choice == "2":
 
